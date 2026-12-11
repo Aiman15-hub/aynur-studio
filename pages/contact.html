@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-68SZ0K5EZS"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-68SZ0K5EZS');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connect with AYNUR Studio about projects, partnerships and general enquiries.">
+
+    <title>Connect | AYNUR Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        /* CONTACT OPTION IMAGE STYLING */
+
+        .contact-option-image {
+            width: 100%;
+            height: 240px;
+            display: block;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.5s ease, filter 0.5s ease;
+        }
+
+        .service-grid article {
+            overflow: hidden;
+        }
+
+        .contact-option-image-wrap {
+            width: 100%;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 22px;
+            background: #0A0A0A;
+        }
+
+        .service-grid article:hover .contact-option-image {
+            transform: scale(1.035);
+            filter: brightness(1.08);
+        }
+
+        @media (max-width: 600px) {
+            .contact-option-image {
+                height: 210px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="../index.html" class="brand">
+            <span class="brand-symbol">✧</span>
+            <span>AYNUR <small>STUDIO</small></span>
+        </a>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="work.html">Our Work</a>
+            <a href="insights.html">Insights</a>
+            <a href="contact.html">Connect</a>
+        </nav>
+
+        <a href="contact.html" class="nav-button">
+            Let's Talk <span>↗</span>
+        </a>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="page-hero">
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h1>
+                Every Great Idea
+                <span>Begins with a Conversation.</span>
+            </h1>
+
+            <p>
+                Have an idea, a question or an opportunity?
+                We'd love to hear what you're imagining.
+            </p>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="page-section">
+            <p class="eyebrow">START A CONVERSATION</p>
+
+            <h2>Let's Create Possibilities.</h2>
+
+            <p>
+                Whether you're exploring a digital project,
+                considering a partnership or simply curious about
+                what we do, this is where the conversation begins.
+            </p>
+        </section>
+
+        <!-- CONTACT OPTIONS -->
+        <section class="page-section">
+            <p class="eyebrow">HOW CAN WE CONNECT?</p>
+
+            <h2>Choose Your Direction.</h2>
+
+            <div class="service-grid">
+
+                <!-- NEW IDEAS / START A PROJECT -->
+                <article>
+                    <div class="contact-option-image-wrap">
+                        <img
+                            src="../images/new ideas.jpeg"
+                            alt="New ideas and creative beginnings at AYNUR Studio"
+                            class="contact-option-image"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <p class="service-number">01 / NEW IDEAS</p>
+                    <h3>Start a Project</h3>
+
+                    <p>
+                        Have a website, application, design or technology
+                        idea? Tell us what you're imagining.
+                    </p>
+                </article>
+
+                <!-- WORK TOGETHER / PARTNERSHIPS -->
+                <article>
+                    <div class="contact-option-image-wrap">
+                        <img
+                            src="../images/partner.jpeg"
+                            alt="Partnership and collaboration at AYNUR Studio"
+                            class="contact-option-image"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <p class="service-number">02 / WORK TOGETHER</p>
+                    <h3>Partnerships</h3>
+
+                    <p>
+                        Interested in collaborating, sharing ideas
+                        or exploring opportunities together?
+                    </p>
+                </article>
+
+                <!-- GENERAL ENQUIRIES -->
+                <article>
+                    <div class="contact-option-image-wrap">
+                        <img
+                            src="../images/enquiries.jpeg"
+                            alt="General enquiries and communication with AYNUR Studio"
+                            class="contact-option-image"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <p class="service-number">03 / GENERAL ENQUIRIES</p>
+                    <h3>General Enquiries</h3>
+
+                    <p>
+                        Have a question about AYNUR Studio?
+                        We'd be happy to hear from you.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ENQUIRY FORM -->
+        <section class="page-section">
+            <p class="eyebrow">TELL US ABOUT YOUR IDEA</p>
+
+            <h2>Start the Conversation.</h2>
+
+            <p>
+                Share a little about what you have in mind.
+                We'll use these details to understand your enquiry.
+            </p>
+
+            <form
+                class="contact-form"
+                action="https://formspree.io/f/moedzodr"
+                method="POST"
+            >
+                <input
+                    type="hidden"
+                    name="_next"
+                    value="https://glowing-blini-32016d.netlify.app/pages/thank-you.html"
+                >
+                <label for="name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="subject">What would you like to discuss?</label>
+
+                <select id="subject" name="subject" required>
+                    <option value="">Choose an enquiry type</option>
+                    <option value="project">Start a Project</option>
+                    <option value="partnership">Partnership</option>
+                    <option value="general">General Enquiry</option>
+                    <option value="other">Something Else</option>
+                </select>
+
+                <label for="message">Your Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Tell us about your idea..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Send Enquiry
+                </button>
+
+                <p class="form-note">
+                    When you submit this form, your name, email address,
+                    enquiry type and message are sent through Formspree
+                    to AYNUR Studio.
+                    Read our <a href="privacy.html">Privacy Policy</a>
+                    for details.
+                </p>
+
+            </form>
+        </section>
+
+        <!-- FAQ LINK -->
+        <section class="page-section">
+            <p class="eyebrow">NEED MORE INFORMATION?</p>
+
+            <h2>Questions Before We Begin?</h2>
+
+            <p>
+                Visit our FAQs page for answers to common questions
+                about AYNUR Studio and our approach.
+            </p>
+
+            <a href="faq.html" class="btn">
+                Explore FAQs
+            </a>
+        </section>
+
+    </main>
+
+    <!-- AYNUR STUDIO FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="brand">
+                    <span class="brand-symbol">✧</span>
+                    <span>AYNUR <small>STUDIO</small></span>
+                </a>
+
+                <p>Where Imagination Becomes Innovation.</p>
+
+                <span class="footer-location">
+                    INDEPENDENT CREATIVE TECHNOLOGY STUDIO
+                </span>
+            </div>
+
+            <div class="footer-links">
+                <h3>EXPLORE</h3>
+                <a href="../index.html">Home</a>
+                <a href="about.html">About AYNUR</a>
+                <a href="services.html">Our Services</a>
+                <a href="work.html">Our Work</a>
+                <a href="insights.html">Insights</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>OUR WORLD</h3>
+                <a href="services.html">AYNUR Web</a>
+                <a href="services.html">AYNUR Design</a>
+                <a href="services.html">AYNUR Tech</a>
+                <a href="services.html">AYNUR AI</a>
+                <a href="services.html">AYNUR Secure</a>
+                <a href="services.html">AYNUR Labs</a>
+            </div>
+
+            <div class="footer-connect">
+                <h3>HAVE AN IDEA?</h3>
+                <p>Let's create something meaningful together.</p>
+                <a href="contact.html">LET'S TALK ↗</a>
+
+                <h3 class="footer-legal-heading">LEGAL</h3>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms &amp; Conditions</a>
+                <a href="cookies.html">Cookie Policy</a>
+                <a href="faq.html">FAQs</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 AYNUR Studio. All rights reserved.</span>
+            <span>IMAGINE · INNOVATE · INSPIRE</span>
+            <a href="../index.html">BACK TO HOME ↑</a>
+        </div>
+
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+
+</body>
+</html>
